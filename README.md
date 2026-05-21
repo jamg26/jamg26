@@ -9,6 +9,7 @@
   - https://throwmyfile.com
   - https://wpsentry.link
   - https://productdesc.runs.site
+  - https://shotlisted.runs.site
 
 ### 📫 Contact: 
   - :telephone_receiver: +63930-469-9769
